@@ -1,0 +1,2458 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.440
+Dr Sunitha Jain: Who started the meeting?
+
+2
+00:00:03.590 --> 00:00:06.500
+Dr Sunitha Jain: The one who started the meeting, please make sure co-host.
+
+3
+00:00:06.500 --> 00:00:08.590
+2026 Batch: This is… I'm making, I'm making.
+
+4
+00:00:15.120 --> 00:00:16.640
+Parag Melvanki: I need to share, ma'am.
+
+5
+00:00:17.090 --> 00:00:18.880
+Dr Sunitha Jain: Yeah, yeah, sure. Got it.
+
+6
+00:00:21.490 --> 00:00:22.340
+2026 Batch: None, sir.
+
+7
+00:00:22.480 --> 00:00:25.479
+Parag Melvanki: Where… where is the sharing option, huh?
+
+8
+00:00:25.900 --> 00:00:30.110
+Dr Sunitha Jain: Below, below in the screen, if you see, you will have option more.
+
+9
+00:00:30.470 --> 00:00:32.030
+Parag Melvanki: Okay, yes, huh.
+
+10
+00:00:32.030 --> 00:00:33.539
+Dr Sunitha Jain: And that starts it.
+
+11
+00:00:33.970 --> 00:00:42.670
+Parag Melvanki: In that, there is record, show captions, docs, whiteboard, meeting information, settings. In settings, I think.
+
+12
+00:00:43.000 --> 00:00:44.639
+Parag Melvanki: Oh, yeah, share screen.
+
+13
+00:00:44.820 --> 00:00:46.340
+Dr Sunitha Jain: Hmm, yes, sir.
+
+14
+00:00:46.670 --> 00:00:47.440
+Parag Melvanki: Yes.
+
+15
+00:00:52.070 --> 00:00:55.110
+Parag Melvanki: window size, when I share it.
+
+16
+00:01:05.830 --> 00:01:08.279
+Parag Melvanki: Share desktop option, ma'am.
+
+17
+00:01:09.300 --> 00:01:12.780
+Dr Sunitha Jain: You have opened the pile, sir. What do you want to say?
+
+18
+00:01:13.430 --> 00:01:15.250
+Parag Melvanki: Fahil is in the desktop.
+
+19
+00:01:15.470 --> 00:01:20.680
+2026 Batch: Yes, sir, if you share desktop, whatever is on your screen, it will be shared desktop.
+
+20
+00:01:20.680 --> 00:01:21.320
+Parag Melvanki: Okay, okay.
+
+21
+00:01:21.320 --> 00:01:21.990
+Dr Sunitha Jain: Yeah.
+
+22
+00:01:23.670 --> 00:01:25.309
+Parag Melvanki: Here, entire desktop, yes.
+
+23
+00:01:25.310 --> 00:01:26.240
+Dr Sunitha Jain: Yes, yes.
+
+24
+00:01:46.450 --> 00:01:47.729
+Parag Melvanki: You're seeing, ma'am?
+
+25
+00:01:48.310 --> 00:01:49.240
+Dr Sunitha Jain: Yes, yes, sir.
+
+26
+00:01:49.240 --> 00:01:50.460
+Parag Melvanki: Yeah, okay.
+
+27
+00:01:53.780 --> 00:01:55.930
+Dr Sunitha Jain: The screen is not yet shared, sir.
+
+28
+00:01:55.930 --> 00:01:59.099
+Parag Melvanki: So I don't know how… okay, I'll just check this.
+
+29
+00:01:59.100 --> 00:01:59.780
+Dr Sunitha Jain: Hmm.
+
+30
+00:02:07.680 --> 00:02:10.090
+Parag Melvanki: Save to cloud. Shall I just stop?
+
+31
+00:02:11.039 --> 00:02:13.059
+Parag Melvanki: Opt for share to cloud?
+
+32
+00:02:13.460 --> 00:02:14.900
+Parag Melvanki: Shared to cloud along.
+
+33
+00:02:16.610 --> 00:02:19.819
+2026 Batch: Yes, sir, yes, sir, now I'm… I'm…
+
+34
+00:02:20.220 --> 00:02:25.900
+2026 Batch: Recording in cloud, probably that is why it says share to cloud. You can just say it's… yes.
+
+35
+00:02:27.060 --> 00:02:30.160
+Parag Melvanki: But I don't see the skid as gone again, huh?
+
+36
+00:02:31.630 --> 00:02:35.829
+Chinmayee: Sir, I think he needs to be a co-host to share his screen.
+
+37
+00:02:36.240 --> 00:02:37.480
+2026 Batch: Saturday co-host.
+
+38
+00:02:37.770 --> 00:02:39.360
+Parag Melvanki: Already I'm a co-host.
+
+39
+00:02:43.030 --> 00:02:44.580
+Parag Melvanki: Now can you see?
+
+40
+00:02:46.160 --> 00:02:48.139
+Parag Melvanki: Yeah, I think no, huh?
+
+41
+00:02:49.440 --> 00:02:50.970
+Parag Melvanki: Now, can you see, sir?
+
+42
+00:02:51.400 --> 00:02:52.370
+Dr Sunitha Jain: No, sir.
+
+43
+00:02:56.190 --> 00:02:58.380
+Dr Sunitha Jain: We can't see your shared screen, sir.
+
+44
+00:02:58.780 --> 00:03:00.210
+Dr Sunitha Jain: We can only see you.
+
+45
+00:03:00.560 --> 00:03:01.650
+Parag Melvanki: Okay, okay, okay.
+
+46
+00:03:02.820 --> 00:03:04.789
+Elango Thirumozhi: So, Rob on the file for sale.
+
+47
+00:03:04.940 --> 00:03:09.050
+Elango Thirumozhi: I've opened it, I've… I've opened the file, and they have it in the queue.
+
+48
+00:03:09.050 --> 00:03:16.729
+Dr Sunitha Jain: But if is it difficult, you can share your file to the sir, so that he will display it on behalf of you, sir.
+
+49
+00:03:16.730 --> 00:03:17.380
+Parag Melvanki: Okay.
+
+50
+00:03:17.840 --> 00:03:18.989
+Dr Sunitha Jain: Is that okay for you, sir?
+
+51
+00:03:18.990 --> 00:03:25.780
+Parag Melvanki: Okay, now I think it's almost done. It is showing me share… should I sign out again, again?
+
+52
+00:03:26.960 --> 00:03:31.550
+Dr Sunitha Jain: No need to sign up completely, just the share option, you can recheck again, sir.
+
+53
+00:03:33.320 --> 00:03:34.859
+Parag Melvanki: Screen sharing is on.
+
+54
+00:03:37.340 --> 00:03:41.110
+Dr Sunitha Jain: Just disconnect from that, and again, you will share it, sir. We share it.
+
+55
+00:03:41.110 --> 00:03:41.700
+Parag Melvanki: today.
+
+56
+00:03:41.840 --> 00:03:42.680
+Parag Melvanki: Yeah.
+
+57
+00:04:08.330 --> 00:04:09.859
+Parag Melvanki: Is it visible now?
+
+58
+00:04:11.140 --> 00:04:12.330
+Dr Sunitha Jain: No, sir.
+
+59
+00:04:12.330 --> 00:04:12.810
+2026 Batch: No.
+
+60
+00:04:16.459 --> 00:04:18.129
+Parag Melvanki: Just now it was visible.
+
+61
+00:04:29.109 --> 00:04:33.829
+Parag Melvanki: I don't know. Initially, it was visible. Again, it… when I said share to cloud, it went off.
+
+62
+00:04:35.930 --> 00:04:42.790
+Dr Sunitha Jain: No, what I can think, you can send it to Elango, sir, or you send it to me, I will share it, sir, on behalf of you.
+
+63
+00:04:43.040 --> 00:04:44.780
+Parag Melvanki: Just terminate them, but I…
+
+64
+00:04:45.270 --> 00:04:50.350
+Dr Sunitha Jain: If Elango… if Elango is fine, then he can do… because since he's the host, it becomes easy.
+
+65
+00:04:51.610 --> 00:04:54.089
+Dr Sunitha Jain: Hello again, sir, is it easy for you to share it, sir?
+
+66
+00:04:54.090 --> 00:04:57.330
+Elango Thirumozhi: Yes, ma'am. I have to download it, and that will take some time.
+
+67
+00:04:57.330 --> 00:05:00.380
+Parag Melvanki: I think I'll leave meeting and then again join. I think that would be…
+
+68
+00:05:00.380 --> 00:05:04.450
+Elango Thirumozhi: No, you struck a Windows button and a tab.
+
+69
+00:05:05.980 --> 00:05:10.010
+Elango Thirumozhi: Windows, better term. The… all the files you have opened will…
+
+70
+00:05:10.110 --> 00:05:13.400
+Elango Thirumozhi: Come to view on the desktop, you click on your site.
+
+71
+00:05:14.090 --> 00:05:15.170
+Elango Thirumozhi: Then it will…
+
+72
+00:05:15.930 --> 00:05:18.150
+Dr Sunitha Jain: Yeah, yeah. Windows plus tab.
+
+73
+00:05:18.390 --> 00:05:19.640
+Parag Melvanki: Windows Plus?
+
+74
+00:05:19.840 --> 00:05:20.930
+Dr Sunitha Jain: Snap, stop.
+
+75
+00:05:23.530 --> 00:05:26.250
+Parag Melvanki: Unless… Tab, okay.
+
+76
+00:05:26.690 --> 00:05:28.600
+Elango Thirumozhi: Yeah, all the files will be viewed in the…
+
+77
+00:05:28.600 --> 00:05:29.929
+Parag Melvanki: Yeah, this,
+
+78
+00:05:29.930 --> 00:05:32.889
+Elango Thirumozhi: You click, you click the file which I have to share.
+
+79
+00:05:32.890 --> 00:05:34.239
+Dr Sunitha Jain: You want to share, yeah.
+
+80
+00:05:49.520 --> 00:05:50.820
+Elango Thirumozhi: Have you opened the file size?
+
+81
+00:05:50.820 --> 00:05:51.770
+Parag Melvanki: If I move.
+
+82
+00:05:52.660 --> 00:05:54.800
+Elango Thirumozhi: Initially, whopen it, and
+
+83
+00:05:55.090 --> 00:05:59.759
+Parag Melvanki: Yeah, opened the file, I've opened it, He didn't speak to me.
+
+84
+00:05:59.760 --> 00:06:00.470
+Elango Thirumozhi: Screen?
+
+85
+00:06:00.800 --> 00:06:03.229
+Elango Thirumozhi: Is it viewed on the screen?
+
+86
+00:06:05.010 --> 00:06:08.260
+Parag Melvanki: Now I'm seeing it, I'm seeing the open file now, but…
+
+87
+00:06:08.640 --> 00:06:15.049
+Parag Melvanki: The share option is… when I say share, it is showing, yeah.
+
+88
+00:06:16.350 --> 00:06:20.299
+2026 Batch: Sir, have you put this on full screen, sir?
+
+89
+00:06:20.300 --> 00:06:21.800
+Parag Melvanki: Yeah, full screen, it is there.
+
+90
+00:06:21.800 --> 00:06:23.519
+2026 Batch: Yeah, yeah, you come out of it.
+
+91
+00:06:23.990 --> 00:06:26.129
+2026 Batch: You come out of the full screen first.
+
+92
+00:06:26.650 --> 00:06:27.310
+Parag Melvanki: Okay.
+
+93
+00:06:27.760 --> 00:06:31.269
+2026 Batch: And then, with the… without full screen, you share now.
+
+94
+00:06:31.750 --> 00:06:33.479
+Parag Melvanki: without full screen.
+
+95
+00:06:33.850 --> 00:06:39.440
+2026 Batch: If you already opened multiple files of the same, closed everything, just keep one file open.
+
+96
+00:06:40.660 --> 00:06:44.149
+Parag Melvanki: Okay, just only one file is open, and Zoom is open. Okay.
+
+97
+00:06:44.150 --> 00:06:49.360
+2026 Batch: And don't put it on full screen now. First up, share your screen.
+
+98
+00:06:50.470 --> 00:06:53.749
+Parag Melvanki: Okay, I'll share the screen fully, yes.
+
+99
+00:06:54.500 --> 00:06:56.759
+2026 Batch: Is it coming? It's still not coming.
+
+100
+00:06:56.760 --> 00:06:59.309
+Parag Melvanki: But I'll just give you a call.
+
+101
+00:07:02.470 --> 00:07:06.779
+2026 Batch: No, I'm on… I'm using this phone to log in to Zoom, sir, yeah.
+
+102
+00:07:06.780 --> 00:07:10.549
+Parag Melvanki: I'll just call you, show you this.
+
+103
+00:07:16.790 --> 00:07:20.049
+Parag Melvanki: Yeah, sir, see, see, sir, can you see the…
+
+104
+00:07:20.710 --> 00:07:34.509
+Parag Melvanki: So, because I'm on Zoom, I'm… Okay, this is on Zoom only. See, I'm showing you my, my desktop, my screen here. So, I'll just select more.
+
+105
+00:07:34.740 --> 00:07:35.650
+Parag Melvanki: Here?
+
+106
+00:07:39.250 --> 00:07:43.629
+Parag Melvanki: I'll select more, I'll go to the settings, then share screen.
+
+107
+00:07:46.530 --> 00:07:49.419
+Parag Melvanki: Yes. This is the one which I'm getting.
+
+108
+00:07:53.770 --> 00:07:54.630
+Parag Melvanki: Cool.
+
+109
+00:07:55.130 --> 00:07:57.400
+Parag Melvanki: Oh, she's the one.
+
+110
+00:07:57.930 --> 00:08:00.060
+Parag Melvanki: Yeah, what I'm sharing…
+
+111
+00:08:00.170 --> 00:08:10.000
+Parag Melvanki: share entire desktop. Advanced, shall I… shall I opt for advanced here? No, don't go for advanced at all, just share desktop should…
+
+112
+00:08:10.170 --> 00:08:15.910
+Parag Melvanki: share, but I don't know why. This, this share entire desktop I am sharing…
+
+113
+00:08:16.070 --> 00:08:20.390
+Parag Melvanki: See, but now this is the one which I am having now.
+
+114
+00:08:20.840 --> 00:08:23.209
+Parag Melvanki: And, this is the…
+
+115
+00:08:24.540 --> 00:08:31.089
+Parag Melvanki: Yeah, it's not coming, sir. No, this is the… then I'll do one thing, who to send now, I'm…
+
+116
+00:08:31.620 --> 00:08:38.269
+Parag Melvanki: Yeah, send it to, Mr. Ayla. Nate, from this desktop, I'm not able to send.
+
+117
+00:08:39.409 --> 00:08:47.019
+Parag Melvanki: Just a minute. I have to go to WhatsApp now. Through desktop, I have to send through WhatsApp. We send through WhatsApp, yeah. Oh, I have to do that.
+
+118
+00:08:49.350 --> 00:08:52.980
+Parag Melvanki: Something else… I think I'll sign out, and then I will do it again.
+
+119
+00:08:53.160 --> 00:08:56.110
+Parag Melvanki: I just signed up with… huh, just log out.
+
+120
+00:08:56.270 --> 00:08:57.750
+Parag Melvanki: Leave, and then…
+
+121
+00:09:20.830 --> 00:09:23.519
+Vandana jhabakh: Ma'am, how many more do present, ma'am, today?
+
+122
+00:09:24.940 --> 00:09:29.870
+Dr Sunitha Jain: Today, I think only Parag Sirh is ready. I don't know about others, no response, nothing.
+
+123
+00:09:30.610 --> 00:09:35.399
+Dr Sunitha Jain: Even Motilal sir from Coimbatur, he was telling, he'll present today.
+
+124
+00:09:36.210 --> 00:09:37.729
+Dr Sunitha Jain: I don't know what's happening.
+
+125
+00:09:43.160 --> 00:09:45.150
+Parag Melvanki: I have to become a co-host, sir.
+
+126
+00:09:46.660 --> 00:09:48.399
+Parag Melvanki: You have to make me a co-host.
+
+127
+00:09:49.250 --> 00:09:50.170
+Parag Melvanki: on that.
+
+128
+00:09:50.820 --> 00:09:52.620
+Parag Melvanki: Hello?
+
+129
+00:09:54.200 --> 00:09:55.760
+Parag Melvanki: My entrance, sir?
+
+130
+00:10:00.720 --> 00:10:02.360
+Parag Melvanki: Hello?
+
+131
+00:10:06.530 --> 00:10:07.949
+Parag Melvanki: Ma'am, can you hear me?
+
+132
+00:10:08.270 --> 00:10:09.069
+Dr Sunitha Jain: Yes, yes, sir.
+
+133
+00:10:09.070 --> 00:10:09.390
+Parag Melvanki: No.
+
+134
+00:10:09.390 --> 00:10:10.089
+Dr Sunitha Jain: I can hear you.
+
+135
+00:10:10.090 --> 00:10:12.800
+Parag Melvanki: You have to make me co-host, man.
+
+136
+00:10:13.380 --> 00:10:15.999
+Dr Sunitha Jain: I think Elangan sir only can make, because he has…
+
+137
+00:10:16.000 --> 00:10:20.119
+Parag Melvanki: Name is Johan, okay. Batch 2026.
+
+138
+00:10:20.600 --> 00:10:21.900
+Parag Melvanki: Elango, sir?
+
+139
+00:10:22.740 --> 00:10:24.810
+Elango Thirumozhi: No, sir, this is my other son.
+
+140
+00:10:24.810 --> 00:10:28.780
+Parag Melvanki: I have to… I have to go… I have not yet co-host, I've rejoined again.
+
+141
+00:10:30.250 --> 00:10:30.960
+Parag Melvanki: I ended up…
+
+142
+00:10:30.960 --> 00:10:32.099
+Elango Thirumozhi: Sunny Esther.
+
+143
+00:10:32.470 --> 00:10:34.420
+Parag Melvanki: Have a rejoin.
+
+144
+00:10:34.420 --> 00:10:34.970
+Elango Thirumozhi: Hold on.
+
+145
+00:10:35.140 --> 00:10:38.570
+Dr Sunitha Jain: Mahindrance, sir. Mahindrance, sir, have to make it…
+
+146
+00:10:39.480 --> 00:10:43.800
+Parag Melvanki: Oh, yes, sir. Yeah, I've rejoined. You have to make me co-host.
+
+147
+00:10:44.590 --> 00:10:46.570
+Parag Melvanki: Okay, sure, sure. Yeah, yeah, yeah.
+
+148
+00:10:49.070 --> 00:10:50.540
+Elango Thirumozhi: Sir, before you go to…
+
+149
+00:10:50.540 --> 00:10:52.360
+2026 Batch: I'll assume you…
+
+150
+00:10:52.360 --> 00:10:53.330
+Elango Thirumozhi: Swap on the file.
+
+151
+00:10:54.190 --> 00:10:55.859
+Parag Melvanki: Yeah, I don't look up, right?
+
+152
+00:10:56.180 --> 00:10:57.380
+Elango Thirumozhi: Minimize it.
+
+153
+00:11:06.120 --> 00:11:07.789
+2026 Batch: I'm making yourself, give me a moment.
+
+154
+00:11:08.250 --> 00:11:09.210
+Parag Melvanki: Yes, huh.
+
+155
+00:11:19.780 --> 00:11:21.460
+2026 Batch: That's our immediate co-host, sir.
+
+156
+00:11:21.930 --> 00:11:22.850
+Parag Melvanki: Yes, huh?
+
+157
+00:11:55.750 --> 00:11:57.910
+Parag Melvanki: And you see? No, but…
+
+158
+00:12:04.820 --> 00:12:06.520
+Dr Sunitha Jain: No, sir, we can't see.
+
+159
+00:12:07.330 --> 00:12:08.790
+Vandana jhabakh: Sir, otherwise you can do one thing.
+
+160
+00:12:08.790 --> 00:12:11.139
+Parag Melvanki: I'll do one thing. I'll,
+
+161
+00:12:11.140 --> 00:12:12.510
+Dr Sunitha Jain: You send a file to…
+
+162
+00:12:12.510 --> 00:12:17.140
+Parag Melvanki: continue, I'll just share the screen till then. I'll open the WhatsApp on this.
+
+163
+00:12:17.310 --> 00:12:18.250
+Parag Melvanki: And I'll share.
+
+164
+00:12:18.250 --> 00:12:21.790
+Vandana jhabakh: You can just share it with any one of us, sir. We will share it for you, sir.
+
+165
+00:12:22.100 --> 00:12:26.439
+Parag Melvanki: I want to open WhatsApp, so opening a WhatsApp will take time for me on the desktop.
+
+166
+00:12:26.440 --> 00:12:29.590
+Vandana jhabakh: You can do it from your mobile, sir. Otherwise, send it by mail or something.
+
+167
+00:12:29.590 --> 00:12:32.170
+Parag Melvanki: That version is not there on the mobile.
+
+168
+00:12:32.790 --> 00:12:37.939
+Parag Melvanki: I've kept it on the screen. That version is not there on the mobile.
+
+169
+00:12:52.120 --> 00:12:56.189
+Vandana jhabakh: You can send it to one of our mails, we can share it for you, if it works.
+
+170
+00:12:56.190 --> 00:12:57.469
+Parag Melvanki: Yeah, I'll do that.
+
+171
+00:15:24.930 --> 00:15:27.319
+Parag: I'm sorry, ma'am, just… I'm trying.
+
+172
+00:15:27.730 --> 00:15:29.500
+Dr Sunitha Jain: Yeah, okay, no problem, yeah.
+
+173
+00:15:29.760 --> 00:15:34.269
+Parag: We can continue the revision, ma'am, till then. Till then, I'll settle with this.
+
+174
+00:15:35.530 --> 00:15:36.150
+Dr Sunitha Jain: Beautiful.
+
+175
+00:15:37.070 --> 00:15:42.090
+Dr Sunitha Jain: So what about, how many… any doubts regarding any topic?
+
+176
+00:15:42.230 --> 00:15:44.420
+Dr Sunitha Jain: Anybody having any issue?
+
+177
+00:15:47.540 --> 00:15:53.679
+Dr Sunitha Jain: regarding study-wise, what you can do is con… Yes, Vandana.
+
+178
+00:15:54.180 --> 00:15:57.399
+Vandana jhabakh: So, what is the pattern of the paper that we have for culture, ma'am?
+
+179
+00:15:58.140 --> 00:16:01.730
+Dr Sunitha Jain: It is 6 into 10, 60. 10-10 mark, 6 questions.
+
+180
+00:16:01.730 --> 00:16:02.119
+Vandana jhabakh: I'm not…
+
+181
+00:16:02.120 --> 00:16:05.080
+Dr Sunitha Jain: You'll be given 10 questions, answer any 6.
+
+182
+00:16:05.900 --> 00:16:11.860
+Vandana jhabakh: Okay, so basically, weightage will be given to all the topics taken from the start, right?
+
+183
+00:16:11.860 --> 00:16:26.609
+Dr Sunitha Jain: Yes. So, we have 10 units, so all the units we'll be covering. You can give importance more on to, you know, festivals, this Parva Parishion, thus lakshan. So, these are quite important festivals for us.
+
+184
+00:16:26.700 --> 00:16:32.530
+Dr Sunitha Jain: There's also a question where you can discuss any, five festivals of your choice.
+
+185
+00:16:33.070 --> 00:16:34.440
+Vandana jhabakh: Okay, okay, okay.
+
+186
+00:16:34.920 --> 00:16:47.680
+Dr Sunitha Jain: And there will be… there will be a general common question which talks about what you have learned from this paper, and one more important question you can say is how Jainism has contributed to Indian culture.
+
+187
+00:16:48.650 --> 00:16:55.059
+Dr Sunitha Jain: So, all these are important questions which will help you to score good marks, so you can prepare accordingly.
+
+188
+00:16:56.070 --> 00:17:03.290
+Vandana jhabakh: So the question that you said, right about any 5 festivals, it'll be, like, 2 marks each, like that, ma'am, or for 10 marks?
+
+189
+00:17:03.290 --> 00:17:05.980
+Dr Sunitha Jain: It's for 10 marks, yes, 2-2 marks each festival.
+
+190
+00:17:07.150 --> 00:17:14.609
+Vandana jhabakh: Okay, so festival, as well as the procurement sites. Specific will not be ours, any, like, no discussion? No, no, no.
+
+191
+00:17:14.619 --> 00:17:30.819
+Dr Sunitha Jain: We never ask specific, because, see, we have two sets of students studying, right? For some, it might be important, but for some, it might not. So, better choices, you take off your choice and describe about it in a better way, so that I'll justify the marks accordingly.
+
+192
+00:17:31.260 --> 00:17:37.650
+Vandana jhabakh: So, you will not specify on one specific pilgrimage site, or one specific festival. It'll be of our choice.
+
+193
+00:17:37.650 --> 00:17:44.880
+Dr Sunitha Jain: If at all any specific festival, it would be only on either daslakshan Parva or Parishan Parva.
+
+194
+00:17:45.100 --> 00:17:46.879
+Vandana jhabakh: Okay, okay, okay, got it.
+
+195
+00:17:47.360 --> 00:17:47.790
+Dr Sunitha Jain: Got it?
+
+196
+00:17:47.790 --> 00:17:48.590
+Vandana jhabakh: Right.
+
+197
+00:17:48.590 --> 00:17:52.149
+Dr Sunitha Jain: In that also, you have a choice. What you can do is…
+
+198
+00:17:52.370 --> 00:17:58.079
+Dr Sunitha Jain: So those are the Gambar, who don't know much about the Slakshantaram, you can write about
+
+199
+00:17:58.410 --> 00:18:01.589
+Dr Sunitha Jain: Parish and Parva also, not at all an issue.
+
+200
+00:18:01.860 --> 00:18:03.769
+Vandana jhabakh: Svet Ambarhu doesn't know much about dust selection.
+
+201
+00:18:03.770 --> 00:18:05.640
+Dr Sunitha Jain: Yes, yes, yes.
+
+202
+00:18:05.890 --> 00:18:06.330
+Vandana jhabakh: Okay.
+
+203
+00:18:06.330 --> 00:18:13.079
+Dr Sunitha Jain: And if I ask Parish and Parva and your Digambar, you can go ahead with the selection Parva, not at all an issue.
+
+204
+00:18:13.430 --> 00:18:13.760
+Vandana jhabakh: Oh.
+
+205
+00:18:14.680 --> 00:18:19.090
+Dr Sunitha Jain: So both vice versa choices given, so you can go accordingly.
+
+206
+00:18:19.350 --> 00:18:24.190
+Vandana jhabakh: So, definitely, pollution, or thekshwan Parag is a must question. We have to read about it.
+
+207
+00:18:24.190 --> 00:18:28.569
+Dr Sunitha Jain: Yeah, festivals and pay premiums are the must question, so you have to go about.
+
+208
+00:18:28.730 --> 00:18:35.050
+Vandana jhabakh: Ma'am, the PDF that you have sent has literally the basics of all the festivals and the pilgrimage sites.
+
+209
+00:18:35.050 --> 00:18:36.689
+Dr Sunitha Jain: Yes, yes, yes.
+
+210
+00:18:36.900 --> 00:18:40.280
+Vandana jhabakh: Okay, so whatever we have done as a presentation is just an…
+
+211
+00:18:40.280 --> 00:18:56.819
+Dr Sunitha Jain: And go ahead with that, yes, yes, sure. Because I was so happy to see all your presentations. You have done a very good job, all of you, the efforts I have seen, how much time you have given for it, and the information you're added, it's all really good. I'm so happy with the presentation.
+
+212
+00:18:57.460 --> 00:19:09.279
+Vandana jhabakh: I think it is because of the way you have taken the class also that motivated us also to do it better, and probably it is our first presentation of MU Jainology that we have not done in any other subject.
+
+213
+00:19:09.780 --> 00:19:10.530
+Dr Sunitha Jain: Oh, good.
+
+214
+00:19:10.530 --> 00:19:24.140
+Vandana jhabakh: trial for us also, and we realized that, I think I realized I'm not about 12 brothers, but it's better to do one presentation and one assignment, so that the more when we're interacting with a new generation, PPT is the way that we can reach too many people.
+
+215
+00:19:24.410 --> 00:19:33.830
+Dr Sunitha Jain: Yes, yes, that's true. It creates attractive, it gives a lot of inputs, ideas, a lot of things coming in, and also you get user-friendly to the AI now.
+
+216
+00:19:33.830 --> 00:19:36.609
+Vandana jhabakh: Yeah, we have to get, we have to get used to these.
+
+217
+00:19:36.610 --> 00:19:37.150
+Dr Sunitha Jain: Yay.
+
+218
+00:19:37.150 --> 00:19:38.779
+Vandana jhabakh: Run away from it, for sure.
+
+219
+00:19:39.200 --> 00:19:42.360
+Dr Sunitha Jain: True, true. Maybe through MA, this might help you.
+
+220
+00:19:42.540 --> 00:19:44.260
+Vandana jhabakh: Definitely.
+
+221
+00:19:44.910 --> 00:19:49.889
+Vandana jhabakh: Fine, ma'am, thank you so much. And, one or two things I wanted to ask,
+
+222
+00:19:49.890 --> 00:19:50.330
+Dr Sunitha Jain: Thank you.
+
+223
+00:19:50.330 --> 00:19:58.320
+Vandana jhabakh: Actually, firstly, that you covered, no, the cultural values, and you have one page where 7 to 8 topics are there.
+
+224
+00:19:58.740 --> 00:20:02.539
+Vandana jhabakh: So, literally, in 10 questions, all these topics will be covered.
+
+225
+00:20:03.160 --> 00:20:07.900
+Dr Sunitha Jain: Yes, you'll be having question on culture also. Values, cultural values is important.
+
+226
+00:20:08.290 --> 00:20:08.970
+Vandana jhabakh: Okay, okay.
+
+227
+00:20:08.970 --> 00:20:16.069
+Dr Sunitha Jain: can go ahead with that also. See, basically what I would say is the whole 10 questions should cover the whole portions.
+
+228
+00:20:16.510 --> 00:20:17.370
+Vandana jhabakh: Yes.
+
+229
+00:20:17.860 --> 00:20:18.829
+Vandana jhabakh: Ma'am, how much are you.
+
+230
+00:20:18.830 --> 00:20:24.040
+Dr Sunitha Jain: And accordingly, can you go for, like, 6 marks? Sorry, 6 questions, 10 marks each.
+
+231
+00:20:24.470 --> 00:20:33.359
+Vandana jhabakh: So, for Denmark's question, how much of, like, we can only maximum give 20 to 25 minutes, and how much should you expect to cover, 4 sides? 5 sides?
+
+232
+00:20:33.360 --> 00:20:41.800
+Dr Sunitha Jain: It doesn't matter, first of all. What it matters… I need a good introduction, whenever you start with your answer.
+
+233
+00:20:41.950 --> 00:20:51.010
+Dr Sunitha Jain: With good conclusion, first point. Second point, always start the topic where you can connect to. Don't directly jump into the question.
+
+234
+00:20:52.710 --> 00:20:59.709
+Dr Sunitha Jain: What is it? Why is it? Accordingly, you can go ahead, and then start with the content so that it will have a good flow.
+
+235
+00:21:00.370 --> 00:21:13.200
+Dr Sunitha Jain: If you know any important codes or where you can do something, it's completely optional, since it's elective, so I'm not burdening you with that. If at all you would like to, please go ahead, no harm in it.
+
+236
+00:21:13.670 --> 00:21:21.200
+Dr Sunitha Jain: And write your… all your answers in a point way, so that it becomes easy for us to go through and correct it.
+
+237
+00:21:21.310 --> 00:21:31.049
+Dr Sunitha Jain: Because in paragraphs, most of the time, it goes stories, stories, stories, and by the time we come to the point, there is, like, you know, lack of, flow, it goes off.
+
+238
+00:21:31.690 --> 00:21:41.970
+Dr Sunitha Jain: So, better you go with the highlighting points with attractive headings and things, so it'll become easy for us also to have an overview how it is done and everything.
+
+239
+00:21:42.660 --> 00:22:02.579
+Dr Sunitha Jain: Yes, stick to the topic, don't get carried away by the thing, because at times, while writing, we become so emotional, and we don't know where we are, and things are getting carried away. So stick to the time, stick to the points. Yes, for pages, if you ask, if you want to write, minimum, minimum three and a half sites is required, because it's… everything is 10-10 marks.
+
+240
+00:22:03.370 --> 00:22:03.920
+Vandana jhabakh: Hmm.
+
+241
+00:22:04.400 --> 00:22:06.880
+Dr Sunitha Jain: Okay, Max is your size? Yes.
+
+242
+00:22:07.380 --> 00:22:11.439
+Kavitha A: Can you post the important questions in a group manner?
+
+243
+00:22:12.530 --> 00:22:13.000
+Dr Sunitha Jain: Sure.
+
+244
+00:22:13.000 --> 00:22:13.979
+Kavitha A: Will it be possible?
+
+245
+00:22:13.980 --> 00:22:14.450
+Dr Sunitha Jain: topic.
+
+246
+00:22:14.450 --> 00:22:14.880
+Kavitha A: Okay.
+
+247
+00:22:14.880 --> 00:22:18.810
+Dr Sunitha Jain: Give the topics, these, these are important, try to cover from that, okay?
+
+248
+00:22:21.710 --> 00:22:23.140
+priyanka darshan: Es unendo, ma'am?
+
+249
+00:22:23.400 --> 00:22:24.760
+Dr Sunitha Jain: The Agent Indra.
+
+250
+00:22:24.760 --> 00:22:33.860
+priyanka darshan: Ma'am, actually, I just wanted to check, do we have… will you be giving a specific festival and a pilgrimage center, or can we…
+
+251
+00:22:33.860 --> 00:22:36.780
+Dr Sunitha Jain: discussed with Vandana just now.
+
+252
+00:22:36.780 --> 00:22:37.250
+priyanka darshan: Okay.
+
+253
+00:22:37.250 --> 00:22:38.390
+Dr Sunitha Jain: play, JAIN ha.
+
+254
+00:22:38.390 --> 00:22:38.750
+priyanka darshan: Yes, sir.
+
+255
+00:22:38.750 --> 00:22:43.119
+Dr Sunitha Jain: I see no specific question on Festival and Pilgrimage Center.
+
+256
+00:22:44.080 --> 00:22:51.240
+Dr Sunitha Jain: Okay? We will only be doing, like, a general question of your choice will be given.
+
+257
+00:22:51.450 --> 00:23:01.380
+Dr Sunitha Jain: any festival or any, pilgrimage center you can go. If at all the questions come, it will only be on Parva Parishion or daslection.
+
+258
+00:23:03.090 --> 00:23:08.509
+Dr Sunitha Jain: So, if you're a Shritambar, you don't know much about the selection, you can go ahead with Parva Parisha.
+
+259
+00:23:08.510 --> 00:23:09.110
+priyanka darshan: Okay, bye.
+
+260
+00:23:09.110 --> 00:23:15.559
+Dr Sunitha Jain: If you're at Digumbar, you don't know about Parisian, go about the selection. So that's no harm in it, it's your choice, you can go with Damar.
+
+261
+00:23:15.560 --> 00:23:17.209
+priyanka darshan: So not those tests…
+
+262
+00:23:17.210 --> 00:23:17.900
+Dr Sunitha Jain: Beds.
+
+263
+00:23:17.900 --> 00:23:18.570
+priyanka darshan: the pilgrim.
+
+264
+00:23:18.570 --> 00:23:19.270
+Dr Sunitha Jain: No, no.
+
+265
+00:23:19.270 --> 00:23:20.040
+priyanka darshan: ambiguous.
+
+266
+00:23:20.040 --> 00:23:21.029
+Dr Sunitha Jain: Everything will be asked like that.
+
+267
+00:23:21.030 --> 00:23:23.650
+priyanka darshan: We can learn any two, three, right, ma'am?
+
+268
+00:23:23.650 --> 00:23:25.290
+Dr Sunitha Jain: Fight. Minimumi bike.
+
+269
+00:23:25.290 --> 00:23:26.359
+priyanka darshan: 5, okay.
+
+270
+00:23:26.550 --> 00:23:36.200
+Dr Sunitha Jain: Yes. See, the importance of that also, before you start the question of festival, I would request everyone to say, first, what is festival? What are the types of festival?
+
+271
+00:23:36.200 --> 00:23:50.019
+Dr Sunitha Jain: And whatever festival they're writing comes under which category. Then describe about each festival, what is the main reason behind it, why we celebrate, and how it helps in the present scenario to celebrate it.
+
+272
+00:23:50.040 --> 00:23:51.920
+Dr Sunitha Jain: So it is like, you know, comparing.
+
+273
+00:23:52.570 --> 00:24:11.349
+Dr Sunitha Jain: So, festival is a compulsory question, you can say, then pilgrimage is one, then you have cultural values, then you have contribution to Jainism in Indian culture, and then about the paper, a general question you'll be having. So, right now, you have all the questions in your hand, so nothing to worry, relax.
+
+274
+00:24:12.680 --> 00:24:14.579
+Dr Sunitha Jain: It's elective only, okay?
+
+275
+00:24:14.580 --> 00:24:15.130
+priyanka darshan: Yes, ma'am.
+
+276
+00:24:15.130 --> 00:24:16.120
+Dr Sunitha Jain: So do your best.
+
+277
+00:24:16.120 --> 00:24:19.540
+priyanka darshan: So, it'll be 6 questions, ma'am, 10 marks.
+
+278
+00:24:19.540 --> 00:24:25.500
+Dr Sunitha Jain: We will give you 10, you have a choice, so you can write any 6, 10 marks each.
+
+279
+00:24:26.870 --> 00:24:29.610
+Dr Sunitha Jain: So, half an hour you get for each question.
+
+280
+00:24:31.690 --> 00:24:34.079
+Dr Sunitha Jain: So, you can complete the paper around you.
+
+281
+00:24:35.510 --> 00:24:37.219
+priyanka darshan: Thank you, Mom, thank you so much, Mom.
+
+282
+00:24:37.220 --> 00:24:39.119
+Dr Sunitha Jain: Happy Diwali, everyone!
+
+283
+00:24:39.120 --> 00:24:40.630
+priyanka darshan: Happy Diwali, happy birthday as well.
+
+284
+00:24:40.630 --> 00:24:43.000
+Dr Sunitha Jain: You all… foods are going on, huh?
+
+285
+00:24:43.000 --> 00:24:45.540
+priyanka darshan: Yes, Mom, I just came down.
+
+286
+00:24:45.540 --> 00:24:47.249
+Dr Sunitha Jain: Okay, good, good.
+
+287
+00:24:47.250 --> 00:24:51.189
+priyanka darshan: In our family, we celebrate it very grandly, none.
+
+288
+00:24:51.730 --> 00:24:57.090
+Dr Sunitha Jain: Yeah, there are actually… even in my side, if you see, at office, it's a very grand celebration.
+
+289
+00:24:57.090 --> 00:25:01.610
+priyanka darshan: Yes, so we can't… we just have to do, ma'am, that's…
+
+290
+00:25:02.000 --> 00:25:06.089
+Dr Sunitha Jain: That's true, that's true. I mean, I go, but I don't do anything.
+
+291
+00:25:06.090 --> 00:25:06.770
+priyanka darshan: Leave me gone.
+
+292
+00:25:07.240 --> 00:25:09.310
+priyanka darshan: Revolutionary, no man.
+
+293
+00:25:09.310 --> 00:25:12.009
+Dr Sunitha Jain: Being in a family, we have to think about everyone.
+
+294
+00:25:12.010 --> 00:25:12.580
+priyanka darshan: Yes, ma'am.
+
+295
+00:25:12.580 --> 00:25:15.860
+Dr Sunitha Jain: And that is what Jain Zimmer's also teaching us, not going against anyone.
+
+296
+00:25:15.860 --> 00:25:16.530
+priyanka darshan: Cheers.
+
+297
+00:25:17.140 --> 00:25:20.710
+priyanka darshan: So, Mommy Papa, they both are in Ladno, my.
+
+298
+00:25:20.710 --> 00:25:21.580
+Dr Sunitha Jain: Oh, wow.
+
+299
+00:25:21.580 --> 00:25:25.669
+priyanka darshan: And they have handed over the baton to us to take care of everything.
+
+300
+00:25:25.990 --> 00:25:27.849
+Dr Sunitha Jain: Good, good, good.
+
+301
+00:25:28.160 --> 00:25:30.029
+priyanka darshan: Thank you, ma'am. Thank you so much, ma'am.
+
+302
+00:25:30.720 --> 00:25:31.970
+Dr Sunitha Jain: Welcome.
+
+303
+00:25:32.840 --> 00:25:34.610
+Dr Sunitha Jain: Yes, Paraksha, you're ready?
+
+304
+00:25:38.560 --> 00:25:41.500
+Dr Sunitha Jain: Anybody helping Paragsa with his presentation?
+
+305
+00:25:43.590 --> 00:25:45.420
+Vandana jhabakh: Parag said, are you sharing?
+
+306
+00:25:46.090 --> 00:25:47.319
+Vandana jhabakh: Is he there, man?
+
+307
+00:25:48.500 --> 00:25:51.640
+Dr Sunitha Jain: I cannot see him on the screen. Now he has come.
+
+308
+00:25:51.760 --> 00:25:53.660
+Parag: Yeah. Nice,
+
+309
+00:25:53.660 --> 00:25:54.670
+Dr Sunitha Jain: Shared it with us.
+
+310
+00:25:54.670 --> 00:25:58.920
+Parag: I shared it, to Elango Sur with you, and
+
+311
+00:25:58.920 --> 00:25:59.380
+Elango Thirumozhi: I don't smart.
+
+312
+00:25:59.380 --> 00:26:01.380
+Parag: Hindrance, sir, I think.
+
+313
+00:26:01.380 --> 00:26:05.060
+priyanka darshan: Parag, sir, I've made you the host, sir.
+
+314
+00:26:05.260 --> 00:26:08.070
+priyanka darshan: So you can share the PPT, I've made you the host.
+
+315
+00:26:09.470 --> 00:26:11.779
+Dr Sunitha Jain: Once you check, sir, once you dry.
+
+316
+00:26:21.410 --> 00:26:21.940
+Vandana jhabakh: I don't think…
+
+317
+00:26:21.940 --> 00:26:22.290
+Parag: delete.
+
+318
+00:26:22.290 --> 00:26:23.060
+Vandana jhabakh: I will.
+
+319
+00:26:23.060 --> 00:26:26.899
+Parag: It was alright. When I checked share on cloud, then it went off.
+
+320
+00:26:27.150 --> 00:26:28.920
+Parag: I don't know, something happened.
+
+321
+00:26:28.920 --> 00:26:30.860
+Dr Sunitha Jain: Somewhere it has been saved in the cloud.
+
+322
+00:26:30.860 --> 00:26:32.700
+Parag: Yeah.
+
+323
+00:26:32.700 --> 00:26:37.080
+Vandana jhabakh: the file and keep it. Then you, share the screen, sir.
+
+324
+00:26:37.370 --> 00:26:40.720
+Parag: I've shared it with Elango, so now he can just…
+
+325
+00:26:40.720 --> 00:26:42.800
+Elango Thirumozhi: Through WhatsApp, huh?
+
+326
+00:26:43.100 --> 00:26:45.500
+priyanka darshan: Then I'll make Elango sir the host.
+
+327
+00:26:45.500 --> 00:26:48.670
+Dr Sunitha Jain: Yes, yes, yes, because he will be sharing the screen.
+
+328
+00:26:50.990 --> 00:26:54.580
+Elango Thirumozhi: So, sent me… True.
+
+329
+00:26:55.840 --> 00:26:59.070
+priyanka darshan: Parag, sir, you have to make Elango, sir, the host.
+
+330
+00:26:59.650 --> 00:27:02.380
+priyanka darshan: I can't do it, because I've handed it over to you.
+
+331
+00:27:03.080 --> 00:27:04.079
+Parag: Oh, no, no.
+
+332
+00:27:07.330 --> 00:27:09.950
+Vandana jhabakh: So, through MU are learning a lot of things, and share.
+
+333
+00:27:09.950 --> 00:27:10.950
+Parag: That's green.
+
+334
+00:27:10.950 --> 00:27:15.620
+Vandana jhabakh: that, something that we generally don't get to do.
+
+335
+00:27:16.060 --> 00:27:18.110
+Dr Sunitha Jain: It's nice, nice to hear that.
+
+336
+00:27:18.830 --> 00:27:26.719
+Vandana jhabakh: Really enjoyed this paper as such, man. Since it is more like an interactive… more like a class, but more of interaction, and
+
+337
+00:27:27.300 --> 00:27:27.890
+Dr Sunitha Jain: Yes.
+
+338
+00:27:28.260 --> 00:27:32.449
+Dr Sunitha Jain: Culture learning itself is full of interaction, and that is where,
+
+339
+00:27:33.160 --> 00:27:40.489
+Dr Sunitha Jain: We feel like, you know, everybody has to get involved in it and share their viewpoints, so that becomes a learning for all.
+
+340
+00:27:41.800 --> 00:27:56.720
+Dr Sunitha Jain: More than, you know, like, teacher and student, I want to make it classes lively, so that everybody can interact, they feel, yes, they are also part of it. It's not only the teacher at the side who keep talking and others that have to listen.
+
+341
+00:28:05.390 --> 00:28:06.780
+Parag: Oh, holy.
+
+342
+00:28:08.410 --> 00:28:10.389
+priyanka darshan: Click on Elango Siri.
+
+343
+00:28:10.390 --> 00:28:12.810
+Parag: Yes, right?
+
+344
+00:28:12.810 --> 00:28:13.809
+Elango Thirumozhi: I'm no longer.
+
+345
+00:28:13.810 --> 00:28:14.250
+Parag: 100%.
+
+346
+00:28:14.650 --> 00:28:15.380
+Elango Thirumozhi: That's treating.
+
+347
+00:28:41.420 --> 00:28:44.850
+Parag: Amen.
+
+348
+00:29:07.480 --> 00:29:09.400
+Parag Melvanki: Master, Elango, sir, you are the host now?
+
+349
+00:29:09.400 --> 00:29:12.080
+Elango Thirumozhi: Yes, yes, sir, I am downloading the file.
+
+350
+00:29:12.080 --> 00:29:12.920
+Parag Melvanki: Yes.
+
+351
+00:30:30.830 --> 00:30:38.039
+Elango Thirumozhi: the file… It's not a competent to me, sir. It cannot be opened by my device, sir.
+
+352
+00:30:38.680 --> 00:30:40.040
+Parag Melvanki: Okay.
+
+353
+00:30:40.040 --> 00:30:41.050
+Elango Thirumozhi: Cannot be opened away.
+
+354
+00:30:41.050 --> 00:30:43.730
+Parag Melvanki: Ma'am, can you open it? I've sent it to you also, ma'am.
+
+355
+00:30:48.770 --> 00:30:51.780
+priyanka darshan: Paragsar, can you send to me, I'll try.
+
+356
+00:30:51.940 --> 00:30:53.160
+Parag Melvanki: Yeah, and boot it.
+
+357
+00:30:57.060 --> 00:30:59.969
+priyanka darshan: Also, you have to make me the host again.
+
+358
+00:31:00.590 --> 00:31:02.829
+Parag Melvanki: Elango serves to make, now I'm not…
+
+359
+00:31:05.010 --> 00:31:08.460
+Parag Melvanki: A lot of learning is happening today.
+
+360
+00:31:08.460 --> 00:31:09.439
+Elango Thirumozhi: No flat food.
+
+361
+00:31:26.720 --> 00:31:28.890
+priyanka darshan: Sir, can you make me the host? I'm trying…
+
+362
+00:31:31.220 --> 00:31:33.300
+Parag Melvanki: You can make MAM host no problem.
+
+363
+00:31:33.300 --> 00:31:33.960
+Elango Thirumozhi: And then…
+
+364
+00:31:52.740 --> 00:31:53.770
+Elango Thirumozhi: Young again.
+
+365
+00:31:54.720 --> 00:31:56.509
+Elango Thirumozhi: How to make you a host man?
+
+366
+00:31:56.950 --> 00:32:02.260
+priyanka darshan: Sir, just click on my name, you'll get that make host. Just,
+
+367
+00:32:02.260 --> 00:32:03.750
+Elango Thirumozhi: Nikan your name, okay, okay.
+
+368
+00:32:03.750 --> 00:32:04.880
+priyanka darshan: Long press.
+
+369
+00:32:04.880 --> 00:32:05.230
+Elango Thirumozhi: Fuck.
+
+370
+00:32:06.580 --> 00:32:07.620
+priyanka darshan: Constable.
+
+371
+00:32:22.100 --> 00:32:22.999
+Elango Thirumozhi: I haven't met him.
+
+372
+00:32:25.870 --> 00:32:27.500
+Elango Thirumozhi: I have made you a co-host.
+
+373
+00:32:27.970 --> 00:32:29.130
+priyanka darshan: Okay, I'm drawing.
+
+374
+00:32:50.800 --> 00:32:52.750
+priyanka darshan: Are you able to see everyone?
+
+375
+00:32:53.160 --> 00:32:53.830
+Parag Melvanki: Yeah.
+
+376
+00:32:53.830 --> 00:32:54.279
+Elango Thirumozhi: Oh, yeah.
+
+377
+00:32:54.280 --> 00:32:54.660
+Dr Sunitha Jain: Yes.
+
+378
+00:32:54.660 --> 00:32:57.810
+Parag Melvanki: Now you have to increase the size of the screen.
+
+379
+00:32:58.620 --> 00:32:59.380
+priyanka darshan: Okay?
+
+380
+00:32:59.930 --> 00:33:04.290
+Parag Melvanki: this… I'm not seeing the whole screen, only part of it I'm seeing from the mobile.
+
+381
+00:33:04.290 --> 00:33:06.480
+priyanka darshan: Actually, I'm doing it from my phone.
+
+382
+00:33:06.480 --> 00:33:07.540
+Parag Melvanki: Whoa.
+
+383
+00:33:08.340 --> 00:33:13.359
+Parag Melvanki: then… Only a little bit we are seeing. Minimize it.
+
+384
+00:33:13.920 --> 00:33:15.140
+Parag Melvanki: Minimize it.
+
+385
+00:33:16.040 --> 00:33:17.929
+Parag Melvanki: It is too small.
+
+386
+00:33:18.850 --> 00:33:20.480
+Parag Melvanki: Quant is too small.
+
+387
+00:33:24.400 --> 00:33:27.190
+Parag Melvanki: Now, it is large, but only part of it is seen.
+
+388
+00:33:36.960 --> 00:33:39.880
+priyanka darshan: Or anyone who is doing from iPad can share.
+
+389
+00:33:40.400 --> 00:33:45.400
+priyanka darshan: iPad or, we can…
+
+390
+00:33:45.630 --> 00:33:49.300
+Parag Melvanki: Chinmay can make Chinmay, I think she can… she's on mobile, but…
+
+391
+00:33:49.300 --> 00:33:52.659
+Chinmayee: I am on mobile, but I think he can zoom it out.
+
+392
+00:33:53.540 --> 00:33:54.390
+Vandana jhabakh: I'm only…
+
+393
+00:33:54.390 --> 00:33:57.269
+Chinmayee: Zoom out on his phone instead of you doing…
+
+394
+00:33:59.620 --> 00:34:05.670
+Parag Melvanki: You can make Ma'am the host, you can make Ma'am the host, she… Able to do it.
+
+395
+00:34:55.670 --> 00:34:59.059
+priyanka darshan: Ma'am, you're the co-host, ma'am, can you just share?
+
+396
+00:34:59.960 --> 00:35:00.830
+priyanka darshan: incentive.
+
+397
+00:35:01.070 --> 00:35:02.190
+Dr Sunitha Jain: What, dear?
+
+398
+00:35:02.390 --> 00:35:05.160
+priyanka darshan: You're the co-host, ma'am. Can you share, ma'am?
+
+399
+00:35:06.080 --> 00:35:08.560
+Dr Sunitha Jain: Hey, just a second.
+
+400
+00:35:11.130 --> 00:35:12.979
+Dr Sunitha Jain: It's in the WhatsApp, right?
+
+401
+00:35:12.980 --> 00:35:18.720
+priyanka darshan: Yes, ma'am, yes, ma'am. Ma'am, I'm doing it from my phone, so sir is not able to see completely.
+
+402
+00:35:23.780 --> 00:35:26.190
+Dr Sunitha Jain: But in WhatsApp, I've not received anything.
+
+403
+00:35:26.190 --> 00:35:28.950
+Parag Melvanki: You've received, man. I've just sent you just now.
+
+404
+00:35:36.230 --> 00:35:37.909
+Dr Sunitha Jain: No, sir, I'm not receiving it.
+
+405
+00:35:37.910 --> 00:35:39.590
+Parag Melvanki: Send it again. I'll send it again.
+
+406
+00:35:39.820 --> 00:35:40.590
+Dr Sunitha Jain: Yeah.
+
+407
+00:35:41.640 --> 00:35:43.279
+Dr Sunitha Jain: What's the… what's your last.
+
+408
+00:35:43.280 --> 00:35:43.870
+Parag Melvanki: absent.
+
+409
+00:35:43.870 --> 00:35:47.220
+Dr Sunitha Jain: Two-digit numbers. What is your last two-digit number, sir?
+
+410
+00:35:47.380 --> 00:35:52.060
+Parag Melvanki: 94492… 15839. 15839.
+
+411
+00:35:52.380 --> 00:35:54.080
+Dr Sunitha Jain: Okay, just give me a minute, sir.
+
+412
+00:35:54.910 --> 00:35:56.350
+Parag Melvanki: I'll send you again.
+
+413
+00:35:58.650 --> 00:36:00.929
+Dr Sunitha Jain: Now, if you send it, it'll be… one second.
+
+414
+00:36:10.010 --> 00:36:11.560
+Dr Sunitha Jain: I'm unable to find some…
+
+415
+00:36:11.560 --> 00:36:12.919
+Parag Melvanki: I'll, I'll send you a link.
+
+416
+00:36:14.780 --> 00:36:22.629
+priyanka darshan: Ma'am, we can do one thing, ma'am. All of us can open the PPT on our phones, and perhaps sir can just explain it.
+
+417
+00:36:23.140 --> 00:36:24.170
+Dr Sunitha Jain: Yeah, that's also fine.
+
+418
+00:36:24.850 --> 00:36:25.330
+Parag Melvanki: They don't.
+
+419
+00:36:25.920 --> 00:36:27.320
+priyanka darshan: That will be better, ma'am.
+
+420
+00:36:27.630 --> 00:36:28.590
+Dr Sunitha Jain: Okay.
+
+421
+00:36:28.590 --> 00:36:30.379
+Parag Melvanki: I'll post it on the Groove.
+
+422
+00:36:30.380 --> 00:36:34.070
+priyanka darshan: Yes, he can post it in the main common group, and they all can…
+
+423
+00:36:34.070 --> 00:36:34.840
+Dr Sunitha Jain: The group, yeah.
+
+424
+00:36:34.840 --> 00:36:36.069
+Parag Melvanki: I can do, yes.
+
+425
+00:36:41.470 --> 00:36:44.019
+Parag Melvanki: Now I've shared meta, just check again.
+
+426
+00:36:45.230 --> 00:36:45.660
+Parag Melvanki: Just now.
+
+427
+00:36:45.660 --> 00:36:47.150
+Dr Sunitha Jain: I just now received the SUV.
+
+428
+00:36:47.150 --> 00:36:48.530
+Parag Melvanki: Yeah, yeah.
+
+429
+00:36:55.100 --> 00:36:55.770
+V.A.PRABAKARAN JAIN: Sydney.
+
+430
+00:37:10.130 --> 00:37:10.930
+V.A.PRABAKARAN JAIN: Absolutely.
+
+431
+00:37:17.110 --> 00:37:20.239
+Dr Sunitha Jain: The problem is, even I'm using through phone only.
+
+432
+00:37:20.240 --> 00:37:21.040
+Parag Melvanki: Oh, okay.
+
+433
+00:37:21.040 --> 00:37:21.810
+Dr Sunitha Jain: Very short.
+
+434
+00:37:22.710 --> 00:37:24.800
+Parag Melvanki: Just try, madam, once, otherwise…
+
+435
+00:37:25.650 --> 00:37:34.180
+Dr Sunitha Jain: Yeah, we will open our PPT and we'll see, sir, simultaneously, so no problem, you can start, talking about it. We'll go through the PPTs.
+
+436
+00:37:34.180 --> 00:37:40.419
+Parag Melvanki: But the audio, I'll just try, because on the mobile, sometimes audio doesn't come up. There's one small audio clip.
+
+437
+00:37:40.860 --> 00:37:41.330
+Dr Sunitha Jain: Okay.
+
+438
+00:37:51.960 --> 00:37:53.780
+Parag Melvanki: I'll start with Namukhar Mantranam.
+
+439
+00:37:54.170 --> 00:37:55.020
+Dr Sunitha Jain: Yes, yes.
+
+440
+00:37:55.020 --> 00:38:07.340
+Parag Melvanki: We have not done Mangalachary. Yeah, yeah.
+
+441
+00:38:16.230 --> 00:38:18.149
+Parag Melvanki: among all immigrants.
+
+442
+00:38:18.380 --> 00:38:21.159
+Parag Melvanki: JJ Nendra to all. JJ Nander Mehta?
+
+443
+00:38:21.360 --> 00:38:29.099
+Parag Melvanki: I've given… been given two topics, the… I am Bill Loli and the Kundalpur in Madhya Pradesh.
+
+444
+00:38:29.270 --> 00:38:36.319
+Parag Melvanki: Ambel Loli is a festival, and undalpur is the pilgrimage center.
+
+445
+00:38:36.750 --> 00:38:40.400
+Parag Melvanki: Coming to IMB Loli, just a minute.
+
+446
+00:38:45.980 --> 00:38:50.289
+Parag Melvanki: This is a 9-day… I am Bill Loli is a 9-day…
+
+447
+00:38:50.900 --> 00:38:53.800
+Parag Melvanki: Now, Padoli, it's a 9-day festival.
+
+448
+00:38:53.960 --> 00:39:06.180
+Parag Melvanki: Of tap and, penance. Usually, it is done in the Svetambar tradition. It is penance, self-discipline, and spiritual purification.
+
+449
+00:39:07.270 --> 00:39:18.660
+Parag Melvanki: What is Ayambe Loli? It is a sacred Jaina observance of penance, self-discipline, and spiritual purification, centered on the Navpath, the nine revered ideals and spiritual guides.
+
+450
+00:39:18.790 --> 00:39:28.369
+Parag Melvanki: It's a Lokothar festival, not Loki, observed mainly by Svettains. Each day is dedicated to one part of the Sunitha Chakra, Yantra.
+
+451
+00:39:28.370 --> 00:39:29.180
+Elango Thirumozhi: I'm getting confused.
+
+452
+00:39:29.570 --> 00:39:37.610
+Parag Melvanki: It is 9 days of observation, done twice a year, every year in Chaitra and in Ashwin.
+
+453
+00:39:37.920 --> 00:39:48.719
+Parag Melvanki: Ashwin Mass. In Chahitra, it is Shukla Saptamil, Chaitra shukla Saptamy, up to Purneema. So that is 9 days. In Ashwin, again, it is
+
+454
+00:39:48.880 --> 00:39:53.429
+Parag Melvanki: Shukla, Ashwin Shukla Saptamy to Purima.
+
+455
+00:39:53.460 --> 00:40:10.100
+Parag Melvanki: So, usually it begins in the middle of Naurat 3 also, in October, usually in October in the dhasra days. Naurata runs from Shukla 1 to Shukla 9. Aymbili runs from Shukla 7 to Shukla 15.
+
+456
+00:40:10.880 --> 00:40:28.699
+Parag Melvanki: Purdima. So, the other… some other season festivals are also overlapping with this, festival. The Mahir Jainthi also falls on Chaitra Shukla Trayodeshi, end of spring, in Chaitra, and Punrik Swami Moksha also happens
+
+457
+00:40:28.730 --> 00:40:33.830
+Parag Melvanki: To be celebrated on the ninth day of Chaitra.
+
+458
+00:40:33.960 --> 00:40:41.870
+Parag Melvanki: Kundrik Swami is… And it happened at Chaturung Jaya Palatan.
+
+459
+00:40:42.750 --> 00:40:57.350
+Parag Melvanki: And in Ashwin, it is a Navaratri which coincides, and also… in Chaitra, it is Ramnaumi and Hanuma and Jain Si also coincide. It is Hindu festivals. In Karnataka, interestingly, we have another
+
+460
+00:40:57.360 --> 00:41:03.169
+Parag Melvanki: festival called Shige Munime. It is, on the…
+
+461
+00:41:03.480 --> 00:41:07.339
+Parag Melvanki: Ninth day of, the same,
+
+462
+00:41:08.050 --> 00:41:18.029
+Parag Melvanki: Oli, on the IMB loli, it falls on the same Purima. It is a farmer's festival, actually. They offer a preparation called, interestingly.
+
+463
+00:41:18.210 --> 00:41:35.810
+Parag Melvanki: sounding similar, it is Ambli, which is, again, it is offered to the farms, and some small puja is done in the farms of Pandavas, Pancha Pandavas, and we all collect… we all collect at the farm with our own food, and we eat there. So, and it is a…
+
+464
+00:41:36.020 --> 00:41:37.639
+Parag Melvanki: Offering to the farm.
+
+465
+00:41:38.050 --> 00:41:39.349
+Parag Melvanki: the notebook…
+
+466
+00:41:39.600 --> 00:41:53.730
+Parag Melvanki: It's 9 supreme posts, 5 Panchaparameshtis, and 4 virtues, Ayanta, Sitta, Acha, Rupada, and sadhur, and 4 virtues are Samit darshan, Samhat Nyan, Samhit charitrans, Ta.
+
+467
+00:41:54.780 --> 00:42:07.699
+Parag Melvanki: So, what do Iambil mean? IMBL, I just researched, it comes from the word acham in Sanskrit, which is liquid, or gruel, or a plain boiled grain soup.
+
+468
+00:42:07.770 --> 00:42:26.109
+Parag Melvanki: And Ambil is a sour, something which is sour, and which we do in Maharashtra. It is a… Ambil is a common word in Maharashtra, and Ambli is a common word in Karnataka, in Canada. And oli is the… in Marathi, it is a series or things that happen in a line. It's an oli.
+
+469
+00:42:28.140 --> 00:42:38.400
+Parag Melvanki: And Ambil and Ambelie are also the simple gruel of poor people and the farmers. It is a staple food in Karnataka, eaten with gratitude, and it is very plain.
+
+470
+00:42:38.740 --> 00:42:43.449
+Parag Melvanki: This I'm mentioning just to, give a…
+
+471
+00:42:43.910 --> 00:42:49.780
+Parag Melvanki: other perspective of the other cultures also, in… and it is also in the JAINS also, in Karnataka and Russia.
+
+472
+00:42:50.920 --> 00:43:05.500
+Parag Melvanki: And the rules of the fastest, it is taken once a day, the food is taken once a day, it is plain boiled grains and pulses eaten in one sitting for all 9 days in a row. It is done at home or together at the mandirje.
+
+473
+00:43:05.730 --> 00:43:21.039
+Parag Melvanki: And, there is no vigor in… taken, so that is, there's no milk or milk products, no sugar, sweets, no sour fruit, foods, no raw vegetables, no oil, salt, spices, tuberts, and roots.
+
+474
+00:43:22.750 --> 00:43:36.269
+Parag Melvanki: And 9 days, it's, carried out in… with the 9 different colored greens. The colors, signify the, you know, prankaparmishti. The rices shows purity, and
+
+475
+00:43:36.270 --> 00:43:47.430
+Parag Melvanki: The color is white, so on the first date is the rice that is taken, consumed. Second date is the wheat, which symbolizes red color of the siddhas, the energy color.
+
+476
+00:43:47.450 --> 00:44:01.289
+Parag Melvanki: And white is the purity, red is the energy color. Her date is, the chana, or yellow color, signifies the qualities of the acharya, or the golden, hue, the purity of the acharyas.
+
+477
+00:44:01.290 --> 00:44:16.129
+Parag Melvanki: And the fourth day, it is the green moon. The green, signifies the Upadhyas. Green is signifying of growth, for knowledge through Upadhyayas. And fifth day it is black or dark blue, so it is…
+
+478
+00:44:16.150 --> 00:44:20.710
+Parag Melvanki: the Sadhus, the Saddakhs, or the…
+
+479
+00:44:20.760 --> 00:44:22.909
+Parag Melvanki: It is… it signifies the silent.
+
+480
+00:44:23.640 --> 00:44:27.889
+Parag Melvanki: Then it's the depth, or the… doing the penance and depth.
+
+481
+00:44:28.110 --> 00:44:33.829
+Parag Melvanki: of the seekers of Satus. And the rest 4 days is white, so it is…
+
+482
+00:44:34.180 --> 00:44:39.769
+Parag Melvanki: Submit darshan, submit yaan, submit charitran, some… again, rice is consumed in these 4 days.
+
+483
+00:44:40.350 --> 00:44:41.860
+Parag Melvanki: So these colors…
+
+484
+00:44:42.490 --> 00:44:54.740
+Parag Melvanki: help to focus us… focus our mind on each day's balance. So, our mind, our taste, and our other senses are all involved into this. So, just to…
+
+485
+00:44:54.990 --> 00:44:58.580
+Parag Melvanki: Game Focus, we have these rituals.
+
+486
+00:44:58.740 --> 00:45:16.959
+Parag Melvanki: So, why it is done? It is done to master the sense of taste, to gain control over Rasanindria, the sense of taste to which we are so much attached emotionally. And your taste is one thing which we are very much closely connected, right, from our one-sensed being, when we were one-sensed.
+
+487
+00:45:16.960 --> 00:45:20.700
+Parag Melvanki: So, we are very closely attached to the sense of taste.
+
+488
+00:45:20.700 --> 00:45:21.920
+Parag Melvanki: And,
+
+489
+00:45:22.060 --> 00:45:39.679
+Parag Melvanki: Secondly, it is to conquer cravings, win over… to win over the enjoyment of taste, and de-link the mind from the tastes, and the soul from the tastes. So, it is to release rag and Advaesh towards the taste, and through that, we again
+
+490
+00:45:39.790 --> 00:45:44.119
+Parag Melvanki: As in transcend to the higher…
+
+491
+00:45:44.430 --> 00:46:03.960
+Parag Melvanki: states. So, tapa is chaanirodha, austerity is the rate, restraint of desire, done for the path of moksha, not for material gain, only if there is joy. So, we feel, tapa is normally, very…
+
+492
+00:46:04.550 --> 00:46:07.230
+Parag Melvanki: Painful or suffering, but it is not.
+
+493
+00:46:07.260 --> 00:46:22.920
+Parag Melvanki: it is the food tapers, and liberation and link to each other. That is the ahara, which is food, along with other aharas also there. Food is within the wider concept of intake, leads to
+
+494
+00:46:22.920 --> 00:46:38.029
+Parag Melvanki: the disciplining practices that purify karmic matter leads to moksha in the long run. So, in Sarvarta City, it is said karmak Shaya. This is done mainly for the shaya of the Karma. Karmak Shayyat tapyati ti tapah.
+
+495
+00:46:38.030 --> 00:46:54.650
+Parag Melvanki: Austerity is that which destroys karmic bondage. Food is not just nourishment. In JAIN thought, it is a tool for purifying karma. The Takvarta Sutra, classifies the austerities practiced on the path of liberation, from… in the ninth chapter.
+
+496
+00:46:55.450 --> 00:46:59.410
+Parag Melvanki: There are 12 kinds of top, in which I'm billfits.
+
+497
+00:46:59.410 --> 00:47:17.479
+Parag Melvanki: It is the, according to Tatwa Sutra, it is Bhayatap and abhentarthap. Bhayatap is of 6 types, and abhantar of 6 types. One interesting thing is, in Bhayatap, which is seen, which is evident outside seen by others, abhantar is not obviously evident, it is inertap.
+
+498
+00:47:17.480 --> 00:47:24.279
+Parag Melvanki: And in Bhaya Tap, 4 of them are related to food. So food is very important in Tap.
+
+499
+00:47:24.390 --> 00:47:34.510
+Parag Melvanki: And, Gruttishand shape, that is limiting up items, and rasa Paritya. So, giving up tests, these two are involved in ambul.
+
+500
+00:47:34.510 --> 00:47:45.649
+Parag Melvanki: I'm Build Festival. The praise Chitta winner is Swathe and Dan, these also, are, later on, are the goals in this top.
+
+501
+00:47:45.650 --> 00:47:47.010
+Parag Melvanki: la bentato.
+
+502
+00:47:47.030 --> 00:47:54.519
+Parag Melvanki: Now, this interesting, thing which I found in recent researches and recent psychology is the
+
+503
+00:47:54.520 --> 00:48:06.769
+Parag Melvanki: Is there something… is something called as float state, described by me highly. In flow state, it is, the state of complete absorption that comes… usually this is
+
+504
+00:48:06.770 --> 00:48:18.529
+Parag Melvanki: related to the sports or some other skills which are done in the outer… outer side. It's not related to the meditation exactly, but it, goes parallel to what our
+
+505
+00:48:18.530 --> 00:48:31.239
+Parag Melvanki: state is in the buildup. So, flow is when challenges meet the skill. So, if I'm skillful in something, and if I get the challenge, which I can,
+
+506
+00:48:31.530 --> 00:48:49.310
+Parag Melvanki: meet confidently that the outcome is the flow state. Flow is a state of complete absorption that comes when a task stretches us just enough. So, Jain teaching says the same of tap. Practiced according to one's capacity, it is shaktitapaha.
+
+507
+00:48:49.620 --> 00:49:08.999
+Parag Melvanki: With awareness and without negligence, without pramada. So, austerity becomes a source of joy, not a suffering. If the challenge is more, and if the suffering is more, then the akulta is more, the anxiety is more, and beyond capacity, it becomes physical hardship, and…
+
+508
+00:49:09.000 --> 00:49:10.979
+Parag Melvanki: Cause for bondage.
+
+509
+00:49:11.210 --> 00:49:20.580
+Parag Melvanki: In the long run. So that is… doesn't become tougher. It is more of bondage. And if it is not a challenge, and it is very easy, then
+
+510
+00:49:20.580 --> 00:49:45.449
+Parag Melvanki: Usually, in… over a period of days, it becomes mechanical, and more boring, sort of, not very interesting. So, top below capacity is a mechanical, becomes a mechanical ritual. So, we have to find the flow state. So, it is somewhere in between the two which is seen in the graph here. The challenge is the top undertaken on the left
+
+511
+00:49:45.450 --> 00:50:05.690
+Parag Melvanki: side, and the right side x-axis is the skill, which is one's capacity, shakti. So, as skill grows, the tap can grow, and we can stay in the channel. So, the conditions of flow in tap are, the goals are clear. Bachakan, the day's goal is taken each morning, so the goal is fixed in the advance.
+
+512
+00:50:05.690 --> 00:50:23.810
+Parag Melvanki: Challenge matches the skill. Shaktit Tapa, which I have just described, and then, immediate feedback comes in, in, form of Pratikramand. A daily review of one's laps is corrected in the same day. Deep focus is there. So, Ndhan and, days now put…
+
+513
+00:50:23.810 --> 00:50:27.459
+Parag Melvanki: One part, one color, one focus. The point is totally focused.
+
+514
+00:50:27.460 --> 00:50:38.560
+Parag Melvanki: And the intrinsic reward is then for moksha, not material gain. And so, also, if there is a joy, then obviously we are progressing.
+
+515
+00:50:38.780 --> 00:50:55.699
+Parag Melvanki: So, where they differ is, flow can arise in any observing activity, like sports and outdoor activities, talks, giving orations and everything, but Tup has a direction. It aims in shedding karmas near jhara, and the joy is a sign, not the goal.
+
+516
+00:50:56.090 --> 00:51:05.659
+Parag Melvanki: So, growing the tub step by step is, first, we start with simple, eating after 48 minutes, past sunrise, then we go to
+
+517
+00:51:05.660 --> 00:51:17.600
+Parag Melvanki: Porsi, where we eat after a perhar, then via sana two times, ekasana one times. IMBil, we progress to one plain Vigay-free meal, and
+
+518
+00:51:17.640 --> 00:51:30.640
+Parag Melvanki: Later on, it is 9 days old IMBLI in a row. Then it is Napad oli tappa, which has 9 oli's in a row, so that takes about 4 Tha…
+
+519
+00:51:30.640 --> 00:51:41.360
+Parag Melvanki: four and a half years, so it is 81 top release happened in, I mean, about four and a half years, and then it becomes over the month of where it is.
+
+520
+00:51:41.360 --> 00:51:46.489
+Parag Melvanki: 1 to 100 IMVs, about 5,050 IMBs and 100 fasts.
+
+521
+00:51:46.590 --> 00:51:54.719
+Parag Melvanki: So, each step raises the challenge a little as capacity grows and the way, flow is kept alive.
+
+522
+00:51:55.250 --> 00:51:59.989
+Parag Melvanki: In the modern, lens, if we see in the medical,
+
+523
+00:52:00.130 --> 00:52:17.790
+Parag Melvanki: In our medical science, we have this concept called gut microbiome, or the gut microbe, which are beneficial for us. So, it's a symbiotic relationship. It's like a Parasparropodrajivaram. The gut microbiome are beneficial for us, and we are beneficial for the gut microbiome.
+
+524
+00:52:17.790 --> 00:52:24.349
+Parag Melvanki: So, simple, plain, once a day food gives us healthier gut microbes, and the cut is…
+
+525
+00:52:24.350 --> 00:52:43.130
+Parag Melvanki: consider it as a second brain because it releases a lot of hormones. Four types of hormones are released, DOSC, that I won't go into the detail. I just prepared it, and I had delivered a talk in the press conference in March. And then we have a clearer mind, a calmer, clearer mind.
+
+526
+00:52:43.340 --> 00:52:49.179
+Parag Melvanki: The health benefit alongside the spiritual aid is there, not a replacement for it.
+
+527
+00:52:49.330 --> 00:53:07.340
+Parag Melvanki: So, reflection and the next steps, not part of the… it is not part of the Digumbar routine, Digumbar tradition, and I have not yet practiced it, but, just because that, thanks to this course, I'm studying it, but something I would like to do, and I would, start small.
+
+528
+00:53:07.340 --> 00:53:11.170
+Parag Melvanki: And then, let's kill and challenge Guru together.
+
+529
+00:53:11.270 --> 00:53:19.999
+Parag Melvanki: So, to research some things, I would go into the research of Ayambil and Ambly, the terminology of that Ambil, because it is very ancient, and
+
+530
+00:53:20.150 --> 00:53:23.799
+Parag Melvanki: A lot of other cultures also have shared this same terminology.
+
+531
+00:53:24.880 --> 00:53:40.860
+Parag Melvanki: Then the religion links, regional links in Marathi and Canada languages, and fix day-by-day food and diet pattern which is there, which we… otherwise, which we should be following after the MBIL, and then, the search research into the flow state.
+
+532
+00:53:41.190 --> 00:53:45.189
+Parag Melvanki: So, thank you. Divyaji has, shared a small…
+
+533
+00:53:45.270 --> 00:54:03.739
+Parag Melvanki: voice message, and she asked that to translate it and put it, but I couldn't translate it completely. The half doesn't come in that, but the essence is there of the… of her message. I don't know whether I can… you can open it in the mobile, but,
+
+534
+00:54:03.740 --> 00:54:06.570
+Parag Melvanki: I'll try to open it on my laptop.
+
+535
+00:54:10.280 --> 00:54:12.639
+Parag Melvanki: And see if you can hear it.
+
+536
+00:54:13.520 --> 00:54:14.270
+Parag Melvanki: Oops.
+
+537
+00:54:19.260 --> 00:54:22.370
+Dr Sunitha Jain: Yes, yes, I've gone through the whole thing.
+
+538
+00:54:22.530 --> 00:54:24.569
+Dr Sunitha Jain: Very well presented, sir.
+
+539
+00:54:24.820 --> 00:54:25.350
+Parag Melvanki: Hmm.
+
+540
+00:54:27.120 --> 00:54:29.149
+Dr Sunitha Jain: Is anybody any question, any doubt?
+
+541
+00:54:32.900 --> 00:54:38.750
+Dr Sunitha Jain: Because you have discussed both about the past Fastings, the importance of fasting.
+
+542
+00:54:38.880 --> 00:54:39.840
+Dr Sunitha Jain: Yes, ma'am.
+
+543
+00:54:44.690 --> 00:54:48.889
+Dr Sunitha Jain: importance of IMB will only also here. Is there any questions from anyone?
+
+544
+00:54:48.890 --> 00:54:51.070
+priyanka darshan: Parag sar tumbacha nagitu.
+
+545
+00:54:51.070 --> 00:54:52.880
+Parag Melvanki: Thank you, ma'am. Thank you.
+
+546
+00:54:52.880 --> 00:54:53.630
+Dr Sunitha Jain: Perfect.
+
+547
+00:54:53.630 --> 00:54:54.250
+priyanka darshan: but I'm.
+
+548
+00:54:54.250 --> 00:54:56.820
+Dr Sunitha Jain: Well presented, and your effort is well seen, sir.
+
+549
+00:54:56.940 --> 00:55:02.319
+Dr Sunitha Jain: Thank you so much for the presentation. Does anybody else want to do the presentation?
+
+550
+00:55:02.510 --> 00:55:04.830
+Parag Melvanki: The second, Kund, Kund,
+
+551
+00:55:04.830 --> 00:55:06.420
+Dr Sunitha Jain: Wonderful, yeah.
+
+552
+00:55:06.420 --> 00:55:08.060
+Vandana jhabakh: Ma'am, I would like to…
+
+553
+00:55:08.060 --> 00:55:09.060
+Parag Melvanki: Yes, open that.
+
+554
+00:55:12.190 --> 00:55:12.970
+Vandana jhabakh: Ma'am?
+
+555
+00:55:13.290 --> 00:55:14.210
+Vandana jhabakh: Can I speak?
+
+556
+00:55:14.210 --> 00:55:14.685
+Parag Melvanki: Overall.
+
+557
+00:55:18.120 --> 00:55:19.410
+Vandana jhabakh: Parag said, can you hear me?
+
+558
+00:55:19.410 --> 00:55:21.320
+Parag Melvanki: Yeah, yeah. Yeah, yeah, yeah, yeah.
+
+559
+00:55:23.040 --> 00:55:37.129
+Vandana jhabakh: Very well taken, sir. I mean, it is, the way… the flow was very, very good, sir, from how you started, how the word I'm belowly, everything came, it went on very well. One small, Srimadra Chandra's, Atma Siddhi.
+
+560
+00:55:37.130 --> 00:55:37.450
+Parag Melvanki: So…
+
+561
+00:55:37.450 --> 00:55:46.639
+Vandana jhabakh: One verse was there, which changed my whole understanding of doing, Thiag and tapachary and all, ma'am. I would like to quote here if you have time.
+
+562
+00:55:46.830 --> 00:55:47.520
+Parag Melvanki: Yeah, yeah.
+
+563
+00:56:00.040 --> 00:56:11.260
+Vandana jhabakh: So, this says that if you're not real… if you're not having the realization of Sora, if you don't have the understanding of what a true soul is, and then do tap.
+
+564
+00:56:11.540 --> 00:56:14.540
+Vandana jhabakh: Then, the whole purpose of Stub is,
+
+565
+00:56:14.800 --> 00:56:18.520
+Vandana jhabakh: It is… it just, stays up to detachment, and,
+
+566
+00:56:19.590 --> 00:56:34.790
+Vandana jhabakh: it just pays up to, the feeling of happiness and things like that. But if that is an understanding, the right understanding, then, the purpose is, really, multifold.
+
+567
+00:56:35.210 --> 00:56:37.720
+Vandana jhabakh: So, that I would like to share.
+
+568
+00:56:37.720 --> 00:56:39.359
+Parag Melvanki: Yes, Vandana. Thank you.
+
+569
+00:56:39.360 --> 00:56:51.980
+Vandana jhabakh: So, the whole idea is, a lot of people, we do tapasya, we do, tapasya karlea, today I have done this, tomorrow…
+
+570
+00:56:52.250 --> 00:56:54.089
+Vandana jhabakh: So the whole idea is…
+
+571
+00:56:54.380 --> 00:57:03.470
+Vandana jhabakh: that kind of inner happiness should be there when tapesa should be, is done. A lot of people do functions and all these things.
+
+572
+00:57:03.680 --> 00:57:06.370
+Vandana jhabakh: So, the whole idea here is,
+
+573
+00:57:06.530 --> 00:57:11.509
+Vandana jhabakh: We get so carried away by external, appreciation, external,
+
+574
+00:57:13.160 --> 00:57:27.069
+Vandana jhabakh: halabula, that we forget what actually is the sole purpose of doing this. So, and tapasya, if it is not done with the right understanding, then, it comes back.
+
+575
+00:57:31.990 --> 00:57:32.590
+Parag Melvanki: Yes.
+
+576
+00:57:38.190 --> 00:57:39.880
+Parag Melvanki: Can I continue the Kundalpur?
+
+577
+00:57:46.880 --> 00:57:48.339
+Parag Melvanki: Can I continue with Kundalpur?
+
+578
+00:57:53.270 --> 00:57:54.440
+Vandana jhabakh: Background noise is coming.
+
+579
+00:57:54.930 --> 00:57:55.480
+Vandana jhabakh: Amazing.
+
+580
+00:57:55.480 --> 00:57:56.150
+Parag Melvanki: Alright, so…
+
+581
+00:58:00.130 --> 00:58:01.250
+Dr Sunitha Jain: Yes, please go ahead, sir.
+
+582
+00:58:01.250 --> 00:58:15.889
+Parag Melvanki: Yeah, madam, yeah. The second part of this presentation is about Kundalpur, which is in Madhya Pradesh. It's a Gumbar Jain Sidakshetra. It's a… they call it the home of Badhaba and Siddhakshetra of Shilidar Kivliji.
+
+583
+00:58:15.950 --> 00:58:17.480
+Parag Melvanki: Industries for me.
+
+584
+00:58:17.540 --> 00:58:41.470
+Parag Melvanki: It is in Damoth district in Madhya Pradesh. We had visited Kundalpur two years back, and it's really one of the most beautiful sites, pilgrimage centers, which everybody must visit. It is on Kundalgiri Hills in Damur District. It is 35 to 37 kilometers from Damogur, and from jabalpur, it is 143 kilometers. It is a complex with 63
+
+585
+00:58:41.470 --> 00:58:42.390
+Parag Melvanki: temples.
+
+586
+00:58:42.390 --> 00:58:45.559
+Parag Melvanki: 40 on the hill and 23 below.
+
+587
+00:58:45.600 --> 00:58:51.320
+Parag Melvanki: the statue, the idol is 50… 15 feet tall. It is,
+
+588
+00:58:51.320 --> 00:59:06.459
+Parag Melvanki: Bhagwan Rishabh Nath, Varinathwan, in Padmasana. Long thought to be Mahavira by the Britishers, but now it is identified as Rishabh Natha from the Yakksha Gumuka and Yakshi Chakrishwarya on its throat.
+
+589
+00:59:06.540 --> 00:59:29.529
+Parag Melvanki: It is 15 feet, seated in Padmasana, 3 feet, pedestal is there, beneath the idol, and two darshanata, life-size images plank on either side, which is not seen in this picture, and, plank on either side of the idol. And at the 6th and 7th century is the time period when it was
+
+590
+00:59:29.630 --> 00:59:30.760
+Parag Melvanki: install.
+
+591
+00:59:31.300 --> 00:59:42.280
+Parag Melvanki: And, it's a Siddhakshetra. So, Sunitha Swami, who was a Kibili, was, E.k. who…
+
+592
+00:59:43.180 --> 00:59:46.269
+Parag Melvanki: who was, Anubhat Khabilit, yes.
+
+593
+00:59:46.490 --> 01:00:06.269
+Parag Melvanki: research, it is Anubhadda Kivli. There were about 700 Anubhadda Kivlis who, individually went to Kabad… took, to Penins and went to… and attained Kval Adnian, and, from here. So here, Sharan Padhukas are still worshipped on the hill. And,
+
+594
+01:00:07.130 --> 01:00:16.540
+Parag Melvanki: Sitak Shetra is where the souls attend moksha. Kundalpur is also a Thikshaetra, due to Varyhaba's title.
+
+595
+01:00:17.010 --> 01:00:22.540
+Parag Melvanki: And, temples on the hill, and by the water, about 40 temples on the hill, and 23…
+
+596
+01:00:22.620 --> 01:00:41.900
+Parag Melvanki: Below, there's a Jal, pund there, Jal Mandir, and it's a beautiful, site. The pond and, at the foot of the hill, where the Jal Mandir is there in the middle. This is a timeline in 7th, 6th, 7th, 7th century CE, it was, installed, and then,
+
+597
+01:00:42.600 --> 01:01:01.039
+Parag Melvanki: in the 1700 CAE, it was restored by Bundela King Chhatrasal, and the credit goes to the… the inscription gives the credit to the Bundela King. Late in 1990s, it was, again, construction was to…
+
+598
+01:01:01.240 --> 01:01:12.040
+Parag Melvanki: taken up. The new temple, under, Acharya, Achaishri Vida Sagar Maharaji, started, and it all was shifted to
+
+599
+01:01:12.040 --> 01:01:24.190
+Parag Melvanki: the new Garhakriha, new temple, on 17 January 2006, and in February 22, a new consecration, or a Panchakalanak, happened in February, from 16 to 23rd.
+
+600
+01:01:24.210 --> 01:01:47.450
+Parag Melvanki: for well over a thousand years, the same idol has been at the heart of the Kundalpur, restored in the time of Chhatrasal, again, rehoused in the new stone temple in our home tech. So, it was, moving of Badhaba in 2006 was quite an ordeal. The ideal idol was moved to its new home while moving.
+
+601
+01:01:47.450 --> 01:02:02.240
+Parag Melvanki: To the new sanctum, despite objections from the Archaeological Society of India… sorry, Archaeological Society of India, Survey of India, and the district administration, the… it all was slowly shifted because that, previous
+
+602
+01:02:02.240 --> 01:02:10.160
+Parag Melvanki: Portion was not suitable, and it was shifted to some few meters, 200 or 300 meters, not very far.
+
+603
+01:02:10.550 --> 01:02:25.749
+Parag Melvanki: And, the standoff ended peacefully, and in 2012, the MP High Court ruled in the temple's trust favor. The story goes, like, the one who was shifting the temple, with his, crane and that,
+
+604
+01:02:25.750 --> 01:02:31.400
+Parag Melvanki: heavy, equipment. It could not lift the temple. In spite of all the…
+
+605
+01:02:31.400 --> 01:02:37.499
+Parag Melvanki: all the trials and attempts, but later, Maharaj Siri asked the…
+
+606
+01:02:37.500 --> 01:02:55.470
+Parag Melvanki: in-charge person who was shifting to take to vegetarianism. And he became a vegetarian, he took a wharf and became a vegetarian there, and then the adult would be shifted after all this. So this shows it is Atisha of that adult.
+
+607
+01:02:56.330 --> 01:03:03.639
+Parag Melvanki: So this is the, Badivaba in the new Garabakh Reha. Construction was still there in 2006.
+
+608
+01:03:03.750 --> 01:03:15.759
+Parag Melvanki: And, you can see the size, it is quite large. And this is Maharaj Sri, Sri Vita Sagarshi Maharaj, lovingly called Chota Bhava after he installed the Badhaba statue.
+
+609
+01:03:15.760 --> 01:03:24.109
+Parag Melvanki: There, and he first stayed there for the 1976 Chaturmas and guided the building of the new temple for more than two decades.
+
+610
+01:03:24.120 --> 01:03:28.849
+Parag Melvanki: And he attends somebody on 18th of February 2024 at Chandra Giri.
+
+611
+01:03:29.020 --> 01:03:30.540
+Parag Melvanki: Tongar Ken.
+
+612
+01:03:31.090 --> 01:03:38.889
+Parag Melvanki: And then, we have this… there are a lot of pictures which we have taken when we had visited the temple two years back.
+
+613
+01:03:38.940 --> 01:03:58.620
+Parag Melvanki: So, this is 189 feet, quite tall, with a tall shikara in a Nagara style of North Indian temples. Tallest of its kind, it is one of the… it's… I think it's the tallest Jaina temple in the world, and built in carved stone, it's a sandstone from Rajasthan, and a yellow stone from Kach. There are 72,
+
+614
+01:03:58.620 --> 01:04:11.289
+Parag Melvanki: Panchaloha Tirthankar idols there. So, 23 of past, present, and future. So, all three cultures we see Tirthankars are there. It's really a beautiful site. I don't have the pictures now.
+
